@@ -4,3 +4,4 @@ Updated as of version `1.0.7`
 
 - [Commands](https://github.com/Liokindy/SFDCT/wiki/Commands)
 - [Features](https://github.com/Liokindy/SFDCT/wiki/Features)
+- [Localization](https://github.com/Liokindy/SFDCT/wiki/Localization)
