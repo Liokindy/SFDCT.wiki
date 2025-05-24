@@ -35,3 +35,7 @@ You can enable the debug-mouse from the map-editor on a normal game and use it t
 Most features can be tweaked by changing their settings on the `SFDCT` panel on the MainMenu or manually editing the `Superfighters Deluxe/SFDCT/config.ini` file.
 
 There are also multiple settings to tweak features of SFD that were previously hard-coded like FilmGrain with normal effects level and low health saturation or hurt-level thresholds
+
+#### LOCALIZATION
+
+Custom SFDCT texts can be translated by creating a custom language XML file, details on the localization page.
